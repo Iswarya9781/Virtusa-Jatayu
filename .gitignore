@@ -1,0 +1,7 @@
+*.pbf
+*.osm
+*.zip
+*.csv
+*.json
+__pycache__/
+.env
